@@ -1,5 +1,5 @@
 # Ex.07 Restaurant Website
-## Date:
+## Date:08.12.2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -28,10 +28,24 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
+~~~
+SPICE GARDEN HTML PAGES
 
+Files included
+- home.html
+- menu.html
+- admin_page.html
+- contact.html
+
+Each page is self-contained with its own CSS. The contact page keeps Django template tags ({% csrf_token %} and {% if success %}) and should be placed in your Django templates folder. The links use the routes from your example; update them if your Django URL patterns use different paths.
+
+The page photos load from Unsplash and require an internet connection.
+~~~
 
 ## OUTPUT:
-
+![alt text](<Screenshot 2026-12-08 214340.png>)
+![alt text](<Screenshot 2026-12-08 214430.png>)
+![alt text](<Screenshot 2026-12-08 214514.png>)
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
